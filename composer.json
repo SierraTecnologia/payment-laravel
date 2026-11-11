@@ -18,7 +18,7 @@
         }
     ],
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
         "ext-json": "*",
         "dompdf/dompdf": "^3.1",
         "illuminate/contracts": "^13.0",
@@ -30,7 +30,7 @@
         "nesbot/carbon": "^3.13",
         "sierratecnologia/payment-php": "^2.0",
         "sierratecnologia/telefonica": "^2.0",
-        "symfony/http-kernel": "^7.2"
+        "symfony/http-kernel": "^7.4"
     },
     "require-dev": {
         "mockery/mockery": "^1.6",
@@ -92,5 +92,5 @@
     ],
     "minimum-stability": "dev",
     "prefer-stable": true,
-    "version": "2.3.0"
+    "version": "2.4.0"
 }
