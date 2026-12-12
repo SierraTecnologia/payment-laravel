@@ -2444,16 +2444,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.1",
+            "version": "3.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
                 "shasum": ""
             },
             "require": {
@@ -2472,13 +2472,13 @@
             "require-dev": {
                 "doctrine/dbal": "^3.6.3 || ^4.0",
                 "doctrine/orm": "^2.15.2 || ^3.0",
-                "friendsofphp/php-cs-fixer": "^v3.87.1",
-                "kylekatarnls/multi-tester": "^2.5.3",
-                "phpmd/phpmd": "^3.0@dev",
+                "friendsofphp/php-cs-fixer": "^3.95.32",
+                "kylekatarnls/multi-tester": "^2.6.1",
+                "phpmd/phpmd": "^3.0.0",
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^2.1.22",
-                "phpunit/phpunit": "^10.5.53",
-                "squizlabs/php_codesniffer": "^3.13.4 || ^4.0.0"
+                "phpstan/phpstan": "^2.3.7",
+                "phpunit/phpunit": "^10.5.67",
+                "squizlabs/php_codesniffer": "^4.0.4"
             },
             "bin": [
                 "bin/carbon"
@@ -2546,7 +2546,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:32:48+00:00"
+            "time": "2026-12-02T10:25:43+00:00"
         },
         {
             "name": "nette/schema",
@@ -3631,10 +3631,16 @@
         {
             "name": "sierratecnologia/muleta",
             "version": "2.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/SierraTecnologia/muleta.git",
+                "reference": "50db44edc628faefa9a57dd617069d8943ad1c54"
+            },
             "dist": {
-                "type": "path",
-                "url": "../muleta",
-                "reference": "639965b2fb9b02939a0b0a5d1a515a66dd1f2cc7"
+                "type": "zip",
+                "url": "https://api.github.com/repos/SierraTecnologia/muleta/zipball/50db44edc628faefa9a57dd617069d8943ad1c54",
+                "reference": "50db44edc628faefa9a57dd617069d8943ad1c54",
+                "shasum": ""
             },
             "require": {
                 "intervention/image": "^4.4",
@@ -3646,6 +3652,7 @@
                 "orchestra/testbench": "^11.0",
                 "phpro/grumphp": "^2.12",
                 "phpunit/phpunit": "^13.0",
+                "psalm/plugin-laravel": "^3.16",
                 "vimeo/psalm": "^6.16.1"
             },
             "suggest": {
@@ -3657,53 +3664,35 @@
             },
             "type": "library",
             "autoload": {
-                "psr-4": {
-                    "Muleta\\": "src/",
-                    "SiUtils\\": "arsenal/utils/",
-                    "SiHelper\\": "arsenal/helper/",
-                    "SiLogic\\": "arsenal/logic/",
-                    "SiObjects\\": "arsenal/objects/",
-                    "SiPlugins\\": "arsenal/plugins/",
-                    "SiWeapons\\": "arsenal/recursos/",
-                    "SiSeed\\": "arsenal/seed/"
-                },
-                "classmap": [
-                    "utils/classes"
-                ],
                 "files": [
                     "utils/funcs/load-laravel.php",
                     "utils/funcs/helperSlugify.php",
                     "utils/funcs/helpers.php",
                     "utils/funcs/Reflection.php"
-                ]
-            },
-            "autoload-dev": {
+                ],
                 "psr-4": {
-                    "Muleta\\Tests\\": "tests"
-                }
-            },
-            "scripts": {
-                "psalm": [
-                    "vendor/bin/psalm"
-                ],
-                "test": [
-                    "vendor/bin/phpunit"
-                ],
-                "test-coverage": [
-                    "vendor/bin/phpunit --coverage-html coverage"
-                ],
-                "format": [
-                    "vendor/bin/php-cs-fixer fix --allow-risky=yes"
+                    "Muleta\\": "src/",
+                    "SiSeed\\": "arsenal/seed/",
+                    "SiLogic\\": "arsenal/logic/",
+                    "SiUtils\\": "arsenal/utils/",
+                    "SiHelper\\": "arsenal/helper/",
+                    "SiObjects\\": "arsenal/objects/",
+                    "SiPlugins\\": "arsenal/plugins/",
+                    "SiWeapons\\": "arsenal/recursos/"
+                },
+                "classmap": [
+                    "utils/classes"
                 ]
             },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
             "authors": [
                 {
                     "name": "SierraTecnologia",
-                    "homepage": "https://sierratecnologia.com.br",
-                    "email": "help@sierratecnologia.com.br"
+                    "email": "help@sierratecnologia.com.br",
+                    "homepage": "https://sierratecnologia.com.br"
                 },
                 {
                     "name": "Ricardo Rebello Sierra",
@@ -3713,34 +3702,47 @@
             "description": "SierraTecnologia common support helpers, contracts, and traits required by various SierraTecnologia packages. Validator functionality, and basic controller included out-of-the-box.",
             "homepage": "https://sierratecnologia.com/packages/muleta/",
             "keywords": [
+                "SierraTecnologia",
                 "contract",
                 "helper",
                 "laravel",
                 "mimetype",
-                "sierratecnologia",
                 "support",
                 "timezones",
                 "trait",
                 "validator"
             ],
             "support": {
+                "docs": "https://github.com/sierratecnologia/muleta/blob/master/README.md",
                 "email": "help@sierratecnologia.com.br",
                 "issues": "https://github.com/sierratecnologia/muleta/issues",
-                "source": "https://github.com/sierratecnologia/muleta",
-                "docs": "https://github.com/sierratecnologia/muleta/blob/master/README.md"
+                "source": "https://github.com/sierratecnologia/muleta"
             },
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "funding": [
+                {
+                    "url": "https://ricasolucoes.com.br/open-source/support-us",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/ricasolucoes",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-11-11T11:16:47+00:00"
         },
         {
             "name": "sierratecnologia/payment-php",
             "version": "2.4.0",
-            "dist": {
-                "type": "path",
-                "url": "../payment-php",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/SierraTecnologia/payment-php.git",
                 "reference": "a33387cc2ad99e21e93aaceac45fa793d93cae59"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/SierraTecnologia/payment-php/zipball/a33387cc2ad99e21e93aaceac45fa793d93cae59",
+                "reference": "a33387cc2ad99e21e93aaceac45fa793d93cae59",
+                "shasum": ""
             },
             "require": {
                 "ext-curl": "*",
@@ -3768,6 +3770,7 @@
                     "SierraTecnologia\\": "src/"
                 }
             },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -3783,23 +3786,39 @@
             "keywords": [
                 "SierraTecnologia",
                 "api",
-                "api",
                 "payment processing",
                 "sdk",
                 "sitec"
             ],
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "support": {
+                "issues": "https://github.com/SierraTecnologia/payment-php/issues",
+                "source": "https://github.com/SierraTecnologia/payment-php/tree/v2.4.0"
+            },
+            "funding": [
+                {
+                    "url": "https://ricasolucoes.com.br/open-source/support-us",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/ricasolucoes",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-11-11T10:43:27+00:00"
         },
         {
             "name": "sierratecnologia/telefonica",
             "version": "2.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/SierraTecnologia/Telefonica.git",
+                "reference": "b13fba79d8b85f396b477f77b3634b99c87db688"
+            },
             "dist": {
-                "type": "path",
-                "url": "../telefonica",
-                "reference": "d0c26a1c14fa52643c4f2782cf1c054adb390ddc"
+                "type": "zip",
+                "url": "https://api.github.com/repos/SierraTecnologia/Telefonica/zipball/b13fba79d8b85f396b477f77b3634b99c87db688",
+                "reference": "b13fba79d8b85f396b477f77b3634b99c87db688",
+                "shasum": ""
             },
             "require": {
                 "illuminate/database": "^13.0",
@@ -3810,7 +3829,10 @@
             },
             "require-dev": {
                 "orchestra/testbench": "^11.0",
-                "phpunit/phpunit": "^13.0"
+                "phpro/grumphp": "^2.12",
+                "phpunit/phpunit": "^13.0",
+                "psalm/plugin-laravel": "^3.16",
+                "vimeo/psalm": "^6.16.1"
             },
             "type": "library",
             "extra": {
@@ -3825,24 +3847,15 @@
                     "Telefonica\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Telefonica\\Tests\\": "tests/"
-                }
-            },
-            "scripts": {
-                "test": [
-                    "vendor/bin/phpunit --no-coverage"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
             "authors": [
                 {
                     "name": "SierraTecnologia",
-                    "homepage": "https://sierratecnologia.com.br",
-                    "email": "help@sierratecnologia.com.br"
+                    "email": "help@sierratecnologia.com.br",
+                    "homepage": "https://sierratecnologia.com.br"
                 },
                 {
                     "name": "Ricardo Rebello Sierra",
@@ -3851,29 +3864,40 @@
             ],
             "description": "Telefonica - Modelos e entidades organizacionais e digitais do ecossistema",
             "keywords": [
+                "SierraTecnologia",
                 "business",
                 "companies",
-                "sierratecnologia",
                 "sites",
                 "telefonica"
             ],
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "support": {
+                "issues": "https://github.com/SierraTecnologia/Telefonica/issues",
+                "source": "https://github.com/SierraTecnologia/Telefonica/tree/v2.4.0"
+            },
+            "funding": [
+                {
+                    "url": "https://ricasolucoes.com.br/open-source/support-us",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/ricasolucoes",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-11-11T14:26:18+00:00"
         },
         {
             "name": "symfony/clock",
-            "version": "v8.1.9",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/clock.git",
-                "reference": "945ea3b64d6da9c1c2c354fe5c07b27455df6442"
+                "reference": "7e6b34563da2870b8041066a12f21e2f69101458"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/clock/zipball/945ea3b64d6da9c1c2c354fe5c07b27455df6442",
-                "reference": "945ea3b64d6da9c1c2c354fe5c07b27455df6442",
+                "url": "https://api.github.com/repos/symfony/clock/zipball/7e6b34563da2870b8041066a12f21e2f69101458",
+                "reference": "7e6b34563da2870b8041066a12f21e2f69101458",
                 "shasum": ""
             },
             "require": {
@@ -3917,7 +3941,7 @@
                 "time"
             ],
             "support": {
-                "source": "https://github.com/symfony/clock/tree/v8.1.9"
+                "source": "https://github.com/symfony/clock/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -3937,7 +3961,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-12T14:32:04+00:00"
+            "time": "2026-10-12T14:32:11+00:00"
         },
         {
             "name": "symfony/console",
@@ -5199,16 +5223,16 @@
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -5260,7 +5284,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -5280,7 +5304,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -6176,16 +6200,16 @@
         },
         {
             "name": "symfony/translation",
-            "version": "v8.1.11",
+            "version": "v8.1.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/translation.git",
-                "reference": "d065adf56e5508293e80d7c140b0a9e043b63e9c"
+                "reference": "3cca42091b3428877ea572c72c83c3c665805e44"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/translation/zipball/d065adf56e5508293e80d7c140b0a9e043b63e9c",
-                "reference": "d065adf56e5508293e80d7c140b0a9e043b63e9c",
+                "url": "https://api.github.com/repos/symfony/translation/zipball/3cca42091b3428877ea572c72c83c3c665805e44",
+                "reference": "3cca42091b3428877ea572c72c83c3c665805e44",
                 "shasum": ""
             },
             "require": {
@@ -6245,7 +6269,7 @@
             "description": "Provides tools to internationalize your application",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/translation/tree/v8.1.11"
+                "source": "https://github.com/symfony/translation/tree/v8.1.14"
             },
             "funding": [
                 {
@@ -6265,7 +6289,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-01T22:27:46+00:00"
+            "time": "2026-12-10T11:03:41+00:00"
         },
         {
             "name": "symfony/translation-contracts",
@@ -11064,16 +11088,16 @@
         },
         {
             "name": "symfony/polyfill-php83",
-            "version": "v1.43.0",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-php83.git",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce"
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/80ccff923a8d61f73ebe9da0aa94e25232f004ce",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce",
+                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
                 "shasum": ""
             },
             "require": {
@@ -11120,7 +11144,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-php83/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-php83/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -11140,7 +11164,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:50:05+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/stopwatch",
